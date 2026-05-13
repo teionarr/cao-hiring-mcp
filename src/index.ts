@@ -6,6 +6,7 @@ import { buildHiringKit } from "./kit.js";
 import {
   SKILL_TEXT,
   REFERENCE_TEXT,
+  MAIN_ARTICLE_TEXT,
   INTERVIEW_QUESTIONS_TEMPLATE,
   INTERVIEW_SCORECARD_TEMPLATE,
   WORK_SAMPLE_GUIDE_TEMPLATE,
@@ -172,6 +173,23 @@ export class HiringCAOMCP extends McpAgent {
       },
       async (uri) => ({
         contents: [{ uri: uri.href, mimeType: "text/markdown", text: SKILL_TEXT }],
+      })
+    );
+
+    this.server.registerResource(
+      "main-article",
+      "reference://chief-agency-officer-main",
+      {
+        title: "The Chief Agency Officer — main article (full thesis)",
+        description:
+          "The full main article on the Chief Agency Officer role and the " +
+          "four-way framework. The 'why' behind every MCP in this family.",
+        mimeType: "text/markdown",
+      },
+      async (uri) => ({
+        contents: [
+          { uri: uri.href, mimeType: "text/markdown", text: MAIN_ARTICLE_TEXT },
+        ],
       })
     );
 

@@ -9,6 +9,7 @@ const root = join(here, "..");
 const files = {
   SKILL_TEXT: join(root, "content", "SKILL_hiring_cao.md"),
   REFERENCE_TEXT: join(root, "content", "REFERENCE_hiring_cao.md"),
+  MAIN_ARTICLE_TEXT: join(root, "content", "MAIN_ARTICLE.md"),
   INTERVIEW_QUESTIONS_TEMPLATE: join(root, "content", "templates", "interview-questions.md"),
   INTERVIEW_SCORECARD_TEMPLATE: join(root, "content", "templates", "interview-scorecard.md"),
   WORK_SAMPLE_GUIDE_TEMPLATE: join(root, "content", "templates", "work-sample-guide.md"),

@@ -1,6 +1,7 @@
 import {
   SKILL_TEXT,
   REFERENCE_TEXT,
+  MAIN_ARTICLE_TEXT,
   INTERVIEW_SCORECARD_TEMPLATE,
 } from "./content.js";
 
@@ -42,7 +43,10 @@ restart the conversation.`;
     "— SKILL INSTRUCTIONS —",
     SKILL_TEXT.trim(),
     "",
-    "— REFERENCE: HIRING A CHIEF AGENCY OFFICER —",
+    "— MAIN ARTICLE: THE CHIEF AGENCY OFFICER (full thesis) —",
+    MAIN_ARTICLE_TEXT.trim(),
+    "",
+    "— REFERENCE: HIRING A CHIEF AGENCY OFFICER (this MCP's subarticle) —",
     REFERENCE_TEXT.trim(),
     "",
     "— TEMPLATE: INTERVIEW SCORECARD —",
